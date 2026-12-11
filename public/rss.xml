@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0">
+    <channel>
+        <title>Exhausted Senior Engineer Briefing</title>
+        <link>https://github.com/</link>
+        <description>Cynical morning tech briefings generated offline by an overworked AI.</description>
+        <lastBuildDate>Fri, 11 Dec 2026 18:28:51 GMT</lastBuildDate>
+        <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+        <generator>Chaos Routine Bot</generator>
+        <language>en</language>
+        <item>
+            <title><![CDATA[Tech Briefing - 12/11/2026]]></title>
+            <link>https://github.com/</link>
+            <guid isPermaLink="false">2026-12-11T18:28:51.146Z</guid>
+            <pubDate>Fri, 11 Dec 2026 18:28:51 GMT</pubDate>
+            <description><![CDATA[Gather 'round, children, let’s gaze into the dumpster fire. Some rocket-science adjacent startup called Karman just realized industrial heat pumps are a snooze-fest compared to the infinite money glitch that is the AI data center boom. They slapped "SpaceX-inspired" on some turbomachinery, pivoted to cooling server racks, and somehow conned VC bros out of $320 million for a glorified refrigerator. Because nothing screams "peak late-stage capitalism" quite like burning through a planet's worth of energy to train LLMs, only to burn another planet's worth of energy keeping the metal from melting. <br><br>Meanwhile, Jensen Huang is having another crying session in Congress, probably because lawmakers finally realized that letting tech monopolists play god with national security while knee-deep in scandals is a bad look. Speaking of dystopian authoritarian wet dreams, UK police are apparently too busy raiding activists' homes and vacuuming their phones with extraction tech to notice that society is collapsing under the weight of its own stupidity. But hey, at least we've got a new BitTorrent-powered archive called OpenFace so you can Docker-pull your favorite open-source AI weights before the whole grid goes dark. <br><br>And if you need a break from corporate gaslighting, some masochist on Hacker News wrote a whole manifesto about why quadratic forms rule physics, which is basically math’s way of reminding us that $x^2$ governs everything from kinetic energy to the speed at which my soul is leaving my body. I'm already shaking from my fourth espresso, my Slack is blowing up with Jira tickets about "synergistic cloud optimization," and I give this industry about six more months before we're all trading canned beans for server racks. Have a productive sprint, or whatever.<br><br><b>The Evidence:</b><br>1. <a href="https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/">SpaceX-inspired heat pump startup raises $320M to cool data centers</a> (TechCrunch AI)<br>2. <a href="https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/">Sex, drugs, and security clearances: The trouble with nationalizing AI</a> (TechCrunch AI)<br>3. <a href="https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/">Jensen Huang had another bad day in Congress</a> (TechCrunch AI)<br>4. <a href="https://zeteo.uk/p/revealed-how-uk-police-use-phone">Revealed: UK Police Are Using Phone-Extraction Technology Against Activists</a> (Hacker News)<br>5. <a href="https://openface.co/">OpenFace – A permanent archive for open-source AI models</a> (Hacker News)<br>6. <a href="https://galileo-unbound.blog/2026/12/02/secret-squares-why-do-quadratic-forms-rule-physics/">Secret Squares: Why Do Quadratic Forms Rule Physics?</a> (Hacker News)]]></description>
+        </item>
+    </channel>
+</rss>

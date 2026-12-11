@@ -1,0 +1,42 @@
+{
+  "updatedAt": "2026-12-11T18:28:51.135Z",
+  "briefing": "Gather 'round, children, let’s gaze into the dumpster fire. Some rocket-science adjacent startup called Karman just realized industrial heat pumps are a snooze-fest compared to the infinite money glitch that is the AI data center boom. They slapped \"SpaceX-inspired\" on some turbomachinery, pivoted to cooling server racks, and somehow conned VC bros out of $320 million for a glorified refrigerator. Because nothing screams \"peak late-stage capitalism\" quite like burning through a planet's worth of energy to train LLMs, only to burn another planet's worth of energy keeping the metal from melting. \n\nMeanwhile, Jensen Huang is having another crying session in Congress, probably because lawmakers finally realized that letting tech monopolists play god with national security while knee-deep in scandals is a bad look. Speaking of dystopian authoritarian wet dreams, UK police are apparently too busy raiding activists' homes and vacuuming their phones with extraction tech to notice that society is collapsing under the weight of its own stupidity. But hey, at least we've got a new BitTorrent-powered archive called OpenFace so you can Docker-pull your favorite open-source AI weights before the whole grid goes dark. \n\nAnd if you need a break from corporate gaslighting, some masochist on Hacker News wrote a whole manifesto about why quadratic forms rule physics, which is basically math’s way of reminding us that $x^2$ governs everything from kinetic energy to the speed at which my soul is leaving my body. I'm already shaking from my fourth espresso, my Slack is blowing up with Jira tickets about \"synergistic cloud optimization,\" and I give this industry about six more months before we're all trading canned beans for server racks. Have a productive sprint, or whatever.",
+  "evidence": [
+    {
+      "source": "TechCrunch AI",
+      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+      "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+      "facts": "• Heat pump startup Karman Industries on Friday said it had raised $320 million at a $1.6 billion post-money valuation on the back of a pivot from industrial heat to data center cooling.\n• When Karman launched just over two years ago with a $4 million pre-seed round, it had its eye on replacing natural gas in industrial applications with high-powered heat pumps built using turbomachinery similar to those used in rocket engines.\n• But as the data center boom took hold, the company used its expertise in moving heat to launch a cooling system it calls a heat processing unit, or HPU, earlier this year."
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+      "facts": "• In Brief\n• Posted:\n• 8:05 AM PST · December 11, 2026"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Jensen Huang had another bad day in Congress",
+      "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+      "facts": "• In Brief\n• Posted:\n• 7:59 AM PST · December 11, 2026"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Revealed: UK Police Are Using Phone-Extraction Technology Against Activists",
+      "url": "https://zeteo.uk/p/revealed-how-uk-police-use-phone",
+      "facts": "• Police officers release an activist from a lock-on during a protest in Rochdale, Greater Manchester, in 2019.\n• Photo by Martin Pope/SOPA Images/LightRocket via Getty Images.Greater Manchester Police raided Lena’s* home in 2025, arresting and questioning her over her alleged involvement in Palestine activism.\n• Officers also seized her devices."
+    },
+    {
+      "source": "Hacker News",
+      "title": "OpenFace – A permanent archive for open-source AI models",
+      "url": "https://openface.co/",
+      "facts": "• Open models and datasets via BitTorrent v2, HTTP WebSeeds, and drop-in HF_ENDPOINT mirrors.\n• MIT-licensed, non-commercial, zero central storage — anyone can mirror it.\n• docker run -d --name openface-seeder --restart unless-stopped -v openface-data:/data -p 6881:6881/tcp -p 6881:6881/udp -e STORAGE_BUDGET=250GB ghcr.io/openface-ai/openface-seeder:latest"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Secret Squares: Why Do Quadratic Forms Rule Physics?",
+      "url": "https://galileo-unbound.blog/2026/12/02/secret-squares-why-do-quadratic-forms-rule-physics/",
+      "facts": "• For anyone who has taken an introductory physics course, quadratics (quantities raised to a square power) seem to rule.\n• There is the square of velocity in kinetic energy,\n• the square of position in the potential energy of a spring,"
+    }
+  ]
+}
