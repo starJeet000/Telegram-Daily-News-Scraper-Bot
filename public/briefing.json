@@ -1,0 +1,24 @@
+{
+  "updatedAt": "2026-12-19T08:16:09.507Z",
+  "briefing": "Ah, another glorious morning in the digital panopticon, fueled by dark roast and the bitter realization that humanity’s entire technological infrastructure is held together by duct tape, crossed fingers, and an unpatched npm package maintained by a teenager in Nebraska. Fresh off making another $11 billion, medical data middleman Quest Diagnostics managed to casually leak the personal and clinical records of 2.45 million patients because apparently, basic cybersecurity is a luxury feature not included in the enterprise tier. I'm sure the C-suite will issue a deeply sincere apology email right before they award themselves multi-million dollar bonuses for cutting data storage costs.\n\nMeanwhile, because chaos is a flat circle, FreshBooks decided to hit the panic button and yank its entire accounting platform offline for over 24 hours. Small businesses and accountants across the globe were left staring blankly at error screens, unable to send invoices or process payroll, presumably having to resort to writing numbers on actual paper like cavemen. But hey, I'm sure migrating your ledger to the \"cloud\"—which is just someone else's computer running a half-baked microservices architecture—seemed like a great idea during the quarterly pitch deck review. \n\nOver in Poland, two major energy giants got their gas station sales completely derailed by cyberattacks, because why secure critical national infrastructure when you can spend that budget hyping up generative AI wrappers instead? The government is treating it as a crisis, but let's be real: the only true crisis is that my lukewarm coffee is gone, and I still have to sit through a stand-up meeting where some PM asks if we can leverage machine learning to prevent our own inevitable, catastrophic database drop. Drink up, team. We're all marching straight toward the dumpster fire.",
+  "evidence": [
+    {
+      "source": "BleepingComputer",
+      "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+      "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+      "facts": "• Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals.\n• Quest Diagnostics is one of the largest clinical laboratory companies in the United States, serving one in three U.S. adults annually and generating more than $11 billion in annual revenue.\n• The company discovered on October 21, 2026, that a threat actor had gained unauthorized access to its Quanum Lab Services Manager (LSM) system."
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "FreshBooks takes accounting platform offline after security threat",
+      "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+      "facts": "• Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours.\n• FreshBooks provides accounting, invoicing, payment processing, expense management, and payroll services to businesses and accounting professionals.\n• BleepingComputer has received numerous tips from FreshBooks customers since Thursday, reporting that they couldn't access their client information, invoices, accounting records, and other business-critical services."
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+      "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+      "facts": "• Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data.\n• According to a government spokesperson, both incidents are serious and have triggered state-backed crisis management responses.\n• At this time, there is no evidence of a connection between the two attacks."
+    }
+  ]
+}
