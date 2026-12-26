@@ -1,0 +1,24 @@
+{
+  "updatedAt": "2026-12-26T08:52:50.427Z",
+  "briefing": "Wake up, buttercup, the circus is open and the clowns are already refactoring their microservices into LLM-driven audio drivers for Linux 7.5. Because what the kernel *really* needed wasn't stability or memory safety, but a stochastic parrot hallucinating its way through your ALSA configuration while bleeding 4 gigabytes of RAM. I’m four cups deep into a roast that tastes like battery acid, and I can already feel my soul leaving my body just reading about this AI brain-rot infecting the base OS. \n\nMeanwhile, Google decided to play Secret Santa on Christmas Day by ripping out GFXSTREAM for Vulkan in VMs because they found a shiny new toy called Venus to obsess over for the next eighteen months before deprecating it via a Medium post. Remember when we wrote software with a lifespan longer than a fruit fly? Ah, sweet summer child, those were the days. Now we just throw two-year-old upstreamed code into the recycling bin like a used napkin because some VP needed a Q4 bullet point for their promotion packet.\n\nAnd to cap off this hellscape, AMD had to ship Enhanced SMT Protection for guest VMs in the same kernel release just so your neighbour’s crypto-mining container can’t side-channel attack your Kubernetes cluster while it's busy burning down the Amazon rainforest to generate a photorealistic image of a cat wearing a monocle. Another glorious morning in the tech industry, where we spend all our time building towering houses of cards out of enterprise garbage and then frantically installing firewalls to keep the inevitable dumpster fire from reaching our desks. Pass the pot.",
+  "evidence": [
+    {
+      "source": "Phoronix",
+      "title": "Linux 7.5 Hears A Lot Of Sound Driver Activity From AI/LLMs",
+      "url": "https://www.phoronix.com/news/Linux-7.5-Sound",
+      "facts": null
+    },
+    {
+      "source": "Phoronix",
+      "title": "Google's GFXSTREAM For Vulkan In VMs Removed For Mesa 27.0 To Focus On Venus",
+      "url": "https://www.phoronix.com/news/Mesa-27.0-Drops-GFXSTREAM",
+      "facts": "• A Christmas Day merge to Mesa 27.0 dropped GFXSTREAM.\n• GFXSTREAM is an open-source Vulkan virtualization driver implementation in Mesa that was developed by Google and upstreamed two years ago into Mesa.\n• GFXSTREAM serializes and forwards the graphics API calls from a guest to the host."
+    },
+    {
+      "source": "Phoronix",
+      "title": "AMD Enhanced SMT Protection For Guest VMs Now Present In Linux 7.5",
+      "url": "https://www.phoronix.com/news/AMD-Guest-ESMTP-Linux-7.5",
+      "facts": null
+    }
+  ]
+}
