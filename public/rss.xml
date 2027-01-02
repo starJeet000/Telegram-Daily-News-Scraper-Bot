@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0">
+    <channel>
+        <title>Exhausted Senior Engineer Briefing</title>
+        <link>https://github.com/</link>
+        <description>Cynical morning tech briefings generated offline by an overworked AI.</description>
+        <lastBuildDate>Sat, 02 Jan 2027 09:27:14 GMT</lastBuildDate>
+        <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+        <generator>Chaos Routine Bot</generator>
+        <language>en</language>
+        <item>
+            <title><![CDATA[Tech Briefing - 1/2/2027]]></title>
+            <link>https://github.com/</link>
+            <guid isPermaLink="false">2027-01-02T09:27:15.001Z</guid>
+            <pubDate>Sat, 02 Jan 2027 09:27:15 GMT</pubDate>
+            <description><![CDATA[*How to regain control of your feed if you’re sticking with social media*<br>• Quitting social media is easier said than done.<br>• But, if you’re tired of your feeds and aren’t ready to give up social media altogether, you can take steps to reclaim your feed across your favorite platforms.<br>• For years, social media giants controlled what users saw in their feeds.<br><br>*AI is coming up with math that even experts find strange*<br>• AI might actually be coming up with new ideas now.<br>• As a new New York Times piece notes, OpenAI turned its AI agents loose this fall to go hunting for breakthroughs in math and computer science.<br>• Using a blend of the two that’s now being called “tensor geometry,” they cracked the Riemann hypothesis, often described as the biggest unsolved problem in math.<br><br>*The AI graveyard: a running list of projects and startups that didn’t make it*<br>• It’s been a rough year for some AI startups.<br>• In October, chatbot platform Character.ai filed for bankruptcy just five years after its founding.<br>• Since then, OpenAI-backed note-taking app Mem has announced it will close in January.<br><br>*Steam On Linux Ends 2026 With 4.4% Marketshare*<br>No summary available.<br><br>*Microsoft Triples The Size Of Their Hyper-V / Azure Linux Maintainer Team*<br>• Don't expect Microsoft to slow down their open-source/Linux contributions in 2027, especially as it pertains to Hyper-V and in turn their Azure infrastructure where Linux continues to dominate among their customers.<br>• In newly-merged changes for Linux 7.5, the Microsoft Hyper-V/Azure maintainership team has been nearly tripled.<br>• Microsoft this past week sent out their Hyper-V kernel changes for Linux 7.5.<br><br>*Linux 7.5 Continues Hardening The Network Code Against Malicious APs*<br>No summary available.<br><br><b>The Evidence:</b><br>1. <a href="https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/">How to regain control of your feed if you’re sticking with social media</a> (TechCrunch AI)<br>2. <a href="https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/">AI is coming up with math that even experts find strange</a> (TechCrunch AI)<br>3. <a href="https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/">The AI graveyard: a running list of projects and startups that didn’t make it</a> (TechCrunch AI)<br>4. <a href="https://www.phoronix.com/news/Steam-Survey-December-2026">Steam On Linux Ends 2026 With 4.4% Marketshare</a> (Phoronix)<br>5. <a href="https://www.phoronix.com/news/Microsoft-More-Hyper-V-Linux">Microsoft Triples The Size Of Their Hyper-V / Azure Linux Maintainer Team</a> (Phoronix)<br>6. <a href="https://www.phoronix.com/news/Linux-7.5-More-Networking">Linux 7.5 Continues Hardening The Network Code Against Malicious APs</a> (Phoronix)]]></description>
+        </item>
+    </channel>
+</rss>

@@ -1,0 +1,42 @@
+{
+  "updatedAt": "2027-01-02T09:27:14.803Z",
+  "briefing": "*How to regain control of your feed if you’re sticking with social media*\n• Quitting social media is easier said than done.\n• But, if you’re tired of your feeds and aren’t ready to give up social media altogether, you can take steps to reclaim your feed across your favorite platforms.\n• For years, social media giants controlled what users saw in their feeds.\n\n*AI is coming up with math that even experts find strange*\n• AI might actually be coming up with new ideas now.\n• As a new New York Times piece notes, OpenAI turned its AI agents loose this fall to go hunting for breakthroughs in math and computer science.\n• Using a blend of the two that’s now being called “tensor geometry,” they cracked the Riemann hypothesis, often described as the biggest unsolved problem in math.\n\n*The AI graveyard: a running list of projects and startups that didn’t make it*\n• It’s been a rough year for some AI startups.\n• In October, chatbot platform Character.ai filed for bankruptcy just five years after its founding.\n• Since then, OpenAI-backed note-taking app Mem has announced it will close in January.\n\n*Steam On Linux Ends 2026 With 4.4% Marketshare*\nNo summary available.\n\n*Microsoft Triples The Size Of Their Hyper-V / Azure Linux Maintainer Team*\n• Don't expect Microsoft to slow down their open-source/Linux contributions in 2027, especially as it pertains to Hyper-V and in turn their Azure infrastructure where Linux continues to dominate among their customers.\n• In newly-merged changes for Linux 7.5, the Microsoft Hyper-V/Azure maintainership team has been nearly tripled.\n• Microsoft this past week sent out their Hyper-V kernel changes for Linux 7.5.\n\n*Linux 7.5 Continues Hardening The Network Code Against Malicious APs*\nNo summary available.",
+  "evidence": [
+    {
+      "source": "TechCrunch AI",
+      "title": "How to regain control of your feed if you’re sticking with social media",
+      "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "facts": "• Quitting social media is easier said than done.\n• But, if you’re tired of your feeds and aren’t ready to give up social media altogether, you can take steps to reclaim your feed across your favorite platforms.\n• For years, social media giants controlled what users saw in their feeds."
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "AI is coming up with math that even experts find strange",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "facts": "• AI might actually be coming up with new ideas now.\n• As a new New York Times piece notes, OpenAI turned its AI agents loose this fall to go hunting for breakthroughs in math and computer science.\n• Using a blend of the two that’s now being called “tensor geometry,” they cracked the Riemann hypothesis, often described as the biggest unsolved problem in math."
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "facts": "• It’s been a rough year for some AI startups.\n• In October, chatbot platform Character.ai filed for bankruptcy just five years after its founding.\n• Since then, OpenAI-backed note-taking app Mem has announced it will close in January."
+    },
+    {
+      "source": "Phoronix",
+      "title": "Steam On Linux Ends 2026 With 4.4% Marketshare",
+      "url": "https://www.phoronix.com/news/Steam-Survey-December-2026",
+      "facts": null
+    },
+    {
+      "source": "Phoronix",
+      "title": "Microsoft Triples The Size Of Their Hyper-V / Azure Linux Maintainer Team",
+      "url": "https://www.phoronix.com/news/Microsoft-More-Hyper-V-Linux",
+      "facts": "• Don't expect Microsoft to slow down their open-source/Linux contributions in 2027, especially as it pertains to Hyper-V and in turn their Azure infrastructure where Linux continues to dominate among their customers.\n• In newly-merged changes for Linux 7.5, the Microsoft Hyper-V/Azure maintainership team has been nearly tripled.\n• Microsoft this past week sent out their Hyper-V kernel changes for Linux 7.5."
+    },
+    {
+      "source": "Phoronix",
+      "title": "Linux 7.5 Continues Hardening The Network Code Against Malicious APs",
+      "url": "https://www.phoronix.com/news/Linux-7.5-More-Networking",
+      "facts": null
+    }
+  ]
+}
